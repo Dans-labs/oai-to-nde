@@ -2,7 +2,11 @@ oai-to-nde
 ==========
 
 Register the datasets of an OAI-PMH repository in the
-[NDE Dataset Register](https://datasetregister.netwerkdigitaalerfgoed.nl/).
+[NDE Dataset Register](https://datasetregister.netwerkdigitaalerfgoed.nl/). 
+
+The [NDE documentation site](https://docs.nde.nl) has a section about registration. 
+There is also a human readable api description with interactive form to do requests: 
+[NDE Dataset Register API](https://datasetregister.netwerkdigitaalerfgoed.nl/api/)
 
 A run consists of three steps:
 
@@ -11,6 +15,8 @@ A run consists of three steps:
 3. Register the URLs with the Dataset Register, or only validate them.
 
 The intermediate lists are stored in a data directory (`work/` by default), so a later run can pick up where an earlier one stopped.
+
+__NOTE__ There is no process in place to do updates with new datasets or re-register failed (and fixed) datasets exports. It could be that another tool will do that, which used this tool and or its code.  
 
 # Requirements
 
